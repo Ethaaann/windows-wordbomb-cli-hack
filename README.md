@@ -24,8 +24,7 @@ A Windows CLI written in Rust that detects Discord's Word Bomb activity, recogni
 
 ## Configuration
 
-
-Before running the project, open `src/main.rs` and replace the username on \*\*line 50\*\* with your Discord username as displayed in the game.
+Before running the project, open `src/main.rs` and replace the username on **line 50** with your Discord username as displayed in the game.
 
 
 
